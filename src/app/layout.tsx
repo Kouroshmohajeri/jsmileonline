@@ -10,6 +10,7 @@ import { WhatsAppFlotante } from "@/components/WhatsAppFlotante";
 import { AvisoCookies } from "@/components/AvisoCookies";
 import { AvisoCarrito } from "@/components/AvisoCarrito";
 import { CarritoProvider } from "@/lib/carrito";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const display = Radio_Canada_Big({
@@ -60,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AvisoCarrito />
         <AvisoCookies />
         </CarritoProvider>
+        <Analytics />
       </body>
     </html>
   );

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { RUTA } from "@/data";
 import { metadatos } from "@/lib/seo";
 import { PanelLead } from "@/components/PanelLead";
+import { GuiaServicio } from "@/components/GuiaServicio";
 
 export const metadata: Metadata = metadatos({
   titulo: "Estudio gratuito de tu factura",
@@ -29,6 +30,15 @@ export default function EstudioGratuito() {
         titulo="Pide tu estudio"
         entradilla="Elige qué factura quieres mejorar, pulsa el botón y adjúntala en el chat de WhatsApp."
         id="solicitar"
+      />
+
+      <GuiaServicio
+        id="guia-titulo"
+        titulo="Qué revisamos en tu factura y qué te llevas"
+        parrafos={[
+          "En la factura de luz y gas miramos la potencia contratada, tu consumo, el precio de la energía y los servicios añadidos que quizá no necesitas. En la de fibra y móvil, la velocidad, las líneas, los gigas y la permanencia que te queda.",
+          "Con eso comparamos las tarifas de las compañías con las que trabajamos y te decimos cuál encaja contigo y cuánto pagarías. Si no te compensa cambiar, también te lo decimos. Usamos tu factura solo para el estudio, sin compromiso, y te atendemos desde Barcelona en español, catalán, inglés, farsi y árabe.",
+        ]}
       />
     </>
   );
