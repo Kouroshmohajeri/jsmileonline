@@ -1,0 +1,38 @@
+/* Tokens de JSMILE Online: tema Grid con la paleta de la marca (marino #021634 y cian #00BAFE, tomados del logotipo). */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --text-poster: clamp(3.5rem, 10.2vw, 10rem); --text-index: clamp(2.5rem, 6vw, 5.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: #FF8A7A; --color-error-paper: #B3261E; --color-success: #1E7F4F;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --header-h: 76px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600; --z-preloader: 1000;
+
+  /* Marca */
+  --color-brand-navy: #021634;
+  --color-brand-cyan: #00BAFE;
+
+  /* Papel y tinta */
+  --color-surface: #FDFEFF; --color-paper: #F7F8FA; --color-paper-2: #ECEFF4; --color-paper-3: #E0E5ED;
+  --color-ink: var(--color-brand-navy); --color-ink-2: #1A2D55; --color-muted: #4C5875;
+  --color-rule: #D3DAE4;
+  --color-accent: var(--color-brand-navy); --color-accent-ink: #F7F9FC; --color-focus: #0079AD;
+
+  /* Campo (marino) y marca (cian) */
+  --color-field: var(--color-brand-navy); --color-field-2: #0B2550; --color-field-ink: #F7F9FC; --color-field-muted: #B6C2DA;
+  --color-mark: var(--color-brand-cyan); --color-mark-2: #4DCFFF; --color-mark-ink: var(--color-brand-navy);
+  --color-mark-text: #00719C;
+  --color-whatsapp: #25D366; --color-whatsapp-2: #1EBE5B; --color-whatsapp-ink: #FFFFFF; --color-shadow-wa: rgb(37 211 102 / 0.35);
+  --color-scrim: rgb(2 22 52 / 0.06); --color-shadow: rgb(2 22 52 / 0.28);
+
+  --font-display: var(--font-rc-big), "Radio Canada Big", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-rc), "Radio Canada", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+  --radius-card: 16px; --radius-control: 10px; --radius-chip: 6px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.035em; --tracking-poster: -0.045em; --display-weight: 700;
+}
