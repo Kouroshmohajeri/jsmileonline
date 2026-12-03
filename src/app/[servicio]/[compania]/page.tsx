@@ -1,9 +1,11 @@
+import { BuscadorOfertas } from "@/components/BuscadorOfertas";
+import { indiceOfertas } from "@/lib/buscador";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { jsonLd, metadatos, schemaMigas, schemaServicio } from "@/lib/seo";
 import { formatoEuros } from "@/lib/mensaje";
-import { RUTA, SERVICIOS, getCompania, getServicio } from "@/data";
+import { RUTA, SERVICIOS, getCompania, getServicio, preciosPrincipales } from "@/data";
 import { ListaOfertas } from "@/components/ListaOfertas";
 import { PanelLead } from "@/components/PanelLead";
 import { ComoFunciona } from "@/components/ComoFunciona";
@@ -23,7 +25,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const c = getCompania(p.servicio, p.compania);
   if (!s || !c) return {};
   const ruta = RUTA.compania(s.slug, c.slug);
-  const conPrecio = c.ofertas.filter((o) => o.precioMensual !== null).map((o) => o.precioMensual as number);
+  const conPrecio = preciosPrincipales(c);
   const desde = conPrecio.length ? ` desde ${formatoEuros(Math.min(...conPrecio))} al mes` : "";
   return metadatos({
     titulo: `${c.nombre}: ofertas de ${s.nombre.toLowerCase()}`,
@@ -83,6 +85,8 @@ export default async function PaginaCompania({ params }: Params) {
           </div>
         </div>
       </section>
+
+      <BuscadorOfertas indice={indiceOfertas(servicio.slug)} titulo={`Busca en ${servicio.nombre.toLowerCase()}`} />
 
       <section className="seccion seccion--pegada" id="ofertas" aria-labelledby="ofertas-titulo">
         <div className="container">

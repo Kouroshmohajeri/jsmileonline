@@ -16,6 +16,7 @@ export const WIBE_GRUPOS: GrupoOfertas[] = [
   { id: "fibra-1gb", titulo: "Fibra 1 Gb y móvil", corto: "Fibra 1 Gb" },
   {
     id: "lineas-adicionales",
+    complemento: true,
     titulo: "Líneas móviles adicionales",
     corto: "Líneas adicionales",
     nota: "Para añadir a tu fibra y móvil de WiBe. Puedes combinar varias.",

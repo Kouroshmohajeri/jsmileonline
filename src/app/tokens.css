@@ -1,4 +1,4 @@
-/* Tokens de JSMILE Online: tema Grid con la paleta de la marca (marino #021634 y cian #00BAFE, tomados del logotipo). */
+/* Tokens de JSMILE Online: tema Grid con la paleta del logotipo (azul petróleo #065974, verde #12B26F, turquesa #088A8A y amarillo #FBD027). */
 :root {
   color-scheme: light;
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
@@ -14,21 +14,26 @@
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600; --z-preloader: 1000;
 
   /* Marca */
-  --color-brand-navy: #021634;
-  --color-brand-cyan: #00BAFE;
+  --color-brand-navy: #065974;
+  --color-brand-deep: #063E52;
+  --color-brand-teal: #088A8A;
+  --color-brand-green: #12B26F;
+  --color-brand-yellow: #FBD027;
+  /* Alias heredado: el acento de marca ahora es el verde del logotipo */
+  --color-brand-cyan: var(--color-brand-green);
 
   /* Papel y tinta */
-  --color-surface: #FDFEFF; --color-paper: #F7F8FA; --color-paper-2: #ECEFF4; --color-paper-3: #E0E5ED;
-  --color-ink: var(--color-brand-navy); --color-ink-2: #1A2D55; --color-muted: #4C5875;
-  --color-rule: #D3DAE4;
-  --color-accent: var(--color-brand-navy); --color-accent-ink: #F7F9FC; --color-focus: #0079AD;
+  --color-surface: #FDFEFE; --color-paper: #F6F9F9; --color-paper-2: #E9F1F1; --color-paper-3: #DCE8E8;
+  --color-ink: var(--color-brand-deep); --color-ink-2: #15506A; --color-muted: #476270;
+  --color-rule: #CFDFE0;
+  --color-accent: var(--color-brand-navy); --color-accent-ink: #F6FBFB; --color-focus: #0A7D8C;
 
   /* Campo (marino) y marca (cian) */
-  --color-field: var(--color-brand-navy); --color-field-2: #0B2550; --color-field-ink: #F7F9FC; --color-field-muted: #B6C2DA;
-  --color-mark: var(--color-brand-cyan); --color-mark-2: #4DCFFF; --color-mark-ink: var(--color-brand-navy);
-  --color-mark-text: #00719C;
+  --color-field: var(--color-brand-deep); --color-field-2: #0A5068; --color-field-ink: #F6FBFB; --color-field-muted: #B3D3D6;
+  --color-mark: var(--color-brand-green); --color-mark-2: #4CCB92; --color-mark-ink: #062E3D;
+  --color-mark-text: #0A7A4C;
   --color-whatsapp: #25D366; --color-whatsapp-2: #1EBE5B; --color-whatsapp-ink: #FFFFFF; --color-shadow-wa: rgb(37 211 102 / 0.35);
-  --color-scrim: rgb(2 22 52 / 0.06); --color-shadow: rgb(2 22 52 / 0.28);
+  --color-scrim: rgb(6 62 82 / 0.06); --color-shadow: rgb(6 62 82 / 0.28);
 
   --font-display: var(--font-rc-big), "Radio Canada Big", ui-sans-serif, system-ui, sans-serif;
   --font-body: var(--font-rc), "Radio Canada", ui-sans-serif, system-ui, sans-serif;

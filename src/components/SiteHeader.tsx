@@ -58,7 +58,7 @@ export function SiteHeader() {
     <header className={`cabecera${abierto ? " cabecera--abierta" : ""}`}>
       <div className="container cabecera__fila">
         <Link href="/" className="cabecera__marca" aria-label="JSMILE Online, inicio" onClick={cerrar}>
-          <Logo className="cabecera__logo" sinLema titulo="JSMILE Online" />
+          <Logo className="cabecera__logo" id="hd" titulo="JSMILE Online" />
         </Link>
 
         <nav aria-label="Principal" className="cabecera__nav">

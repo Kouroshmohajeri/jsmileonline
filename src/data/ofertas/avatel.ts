@@ -19,6 +19,7 @@ export const AVATEL_GRUPOS: GrupoOfertas[] = [
   { id: "conecta", titulo: "Fibra, fijo y móvil", corto: "Packs Conecta" },
   {
     id: "lineas-adicionales",
+    complemento: true,
     titulo: "Líneas móviles adicionales",
     corto: "Líneas adicionales",
     nota: "Para añadir a tu pack Conecta de Avatel.",

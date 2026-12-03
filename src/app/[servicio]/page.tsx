@@ -1,4 +1,6 @@
 import { GuiaServicio } from "@/components/GuiaServicio";
+import { BuscadorOfertas } from "@/components/BuscadorOfertas";
+import { indiceOfertas } from "@/lib/buscador";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -44,6 +46,12 @@ export default async function PaginaServicio({ params }: Params) {
           <p className="lead cabeza__entradilla">{servicio.entradilla}</p>
         </div>
       </section>
+
+      <BuscadorOfertas
+        indice={indiceOfertas(servicio.slug)}
+        titulo={`Busca en ${servicio.nombre.toLowerCase()}`}
+        placeholder={servicio.slug === "fibra-movil" ? "Busca: Netflix, 1 Gb, ilimitados, fútbol…" : servicio.slug === "alarmas" ? "Busca: casa, negocio, cámara, Verisure…" : "Busca: luz, luz y gas, Iberdrola…"}
+      />
 
       <section className="seccion seccion--pegada" aria-label={`Compañías de ${servicio.nombre.toLowerCase()}`}>
         <div className="container">

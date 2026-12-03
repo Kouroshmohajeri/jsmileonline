@@ -1,14 +1,14 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { LOGO_J, LOGO_SWOOSH, LOGO_TAGLINE, LOGO_VIEWBOX, LOGO_WORD } from "@/components/logo-paths";
+import { LOGO_DEGRADADOS, LOGO_PARTES, LOGO_TINTA, LOGO_VIEWBOX } from "@/components/logo-paths";
 
 export const OG_TAMANO = { width: 1200, height: 630 };
 
-const NAVY = "#021634";
-const CIAN = "#00BAFE";
-const BLANCO = "#F7F9FC";
-const GRIS = "#B6C2DA";
+const FONDO = "#F6F9F9";
+const TINTA = "#063E52";
+const VERDE = "#0A7A4C";
+const GRIS = "#476270";
 
 /** Carga Radio Canada Big (la tipografía de la web) solo con las letras necesarias; si falla, usa la de serie. */
 async function fuente(texto: string): Promise<ArrayBuffer | null> {
@@ -56,17 +56,26 @@ export async function imagenOg({
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "64px 72px",
-          background: NAVY,
-          color: BLANCO,
+          background: FONDO,
+          color: TINTA,
+          borderBottom: "14px solid #12B26F",
           fontFamily: datosFuente ? "Radio Canada Big" : undefined,
         }}
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <svg width="300" height="144" viewBox={LOGO_VIEWBOX}>
-            <path fill={CIAN} fillRule="evenodd" d={LOGO_J} />
-            <path fill={BLANCO} fillRule="evenodd" d={LOGO_WORD} />
-            <path fill={BLANCO} fillRule="evenodd" d={LOGO_TAGLINE} />
-            <path fill={CIAN} fillRule="evenodd" d={LOGO_SWOOSH} />
+          <svg width="560" height="135" viewBox={LOGO_VIEWBOX}>
+            <defs>
+              {LOGO_DEGRADADOS.map((g) => (
+                <linearGradient key={g.id} id={g.id} gradientUnits="userSpaceOnUse" x1={g.x1} y1={g.y1} x2={g.x2} y2={g.y2}>
+                  {g.stops.map(([o, c]) => (
+                    <stop key={o} offset={o} stopColor={c} />
+                  ))}
+                </linearGradient>
+              ))}
+            </defs>
+            {LOGO_PARTES.map((p, i) => (
+              <path key={i} fill={p.t ? LOGO_TINTA : p.f} fillRule="evenodd" d={p.d} />
+            ))}
           </svg>
           {logo && (
             <div
@@ -79,6 +88,7 @@ export async function imagenOg({
                 padding: 28,
                 borderRadius: 24,
                 background: "#FFFFFF",
+                border: "2px solid #CFDFE0",
               }}
             >
               <img src={logo} alt="" style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }} />
@@ -87,7 +97,7 @@ export async function imagenOg({
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div style={{ display: "flex", fontSize: 84, fontWeight: 700, lineHeight: 1, letterSpacing: -3 }}>{titulo}</div>
-          <div style={{ display: "flex", fontSize: 38, color: CIAN, lineHeight: 1.2 }}>{subtitulo}</div>
+          <div style={{ display: "flex", fontSize: 38, color: VERDE, lineHeight: 1.2 }}>{subtitulo}</div>
         </div>
         <div style={{ display: "flex", fontSize: 28, color: GRIS }}>jsmileonline.es</div>
       </div>

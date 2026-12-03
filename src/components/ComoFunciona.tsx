@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Compania, Servicio } from "@/data";
+import { preciosPrincipales, type Compania, type Servicio } from "@/data";
 import { formatoEuros } from "@/lib/mensaje";
 
 /**
@@ -7,7 +7,7 @@ import { formatoEuros } from "@/lib/mensaje";
  * Da a cada página contenido útil y distinto para los buscadores.
  */
 export function ComoFunciona({ servicio, compania }: { servicio: Servicio; compania: Compania }) {
-  const precios = compania.ofertas.filter((o) => o.precioMensual !== null).map((o) => o.precioMensual as number);
+  const precios = preciosPrincipales(compania);
   const factura = compania.ofertas.some((o) => o.pideFactura);
   const n = compania.ofertas.length;
   const tipo = servicio.nombre.toLowerCase();

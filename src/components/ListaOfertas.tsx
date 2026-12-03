@@ -1,5 +1,6 @@
 import { waHref } from "@/config/contacto";
 import type { Compania, Oferta, Servicio } from "@/data";
+import { plataformasDe } from "@/data/plataformas";
 import { construirMensaje, formatoEuros } from "@/lib/mensaje";
 import { BotonCarrito } from "./BotonCarrito";
 import { IconoChat } from "./Iconos";
@@ -9,14 +10,26 @@ function TarjetaOferta({ o, servicio, compania }: { o: Oferta; servicio: Servici
   const esCifra = (e: string) => /^(Fibra|Móvil|Detectores|Permanencia)/.test(e);
   const specs = o.detalles.filter((d) => esCifra(d.etiqueta));
   const textos = o.detalles.filter((d) => !esCifra(d.etiqueta));
+  const plataformas = plataformasDe([o.nombre, o.condiciones, ...(o.etiquetas ?? []), ...o.detalles.map((d) => d.valor)]);
 
   return (
-    <li className="oferta">
+    <li className="oferta" id={`oferta-${o.id}`}>
       {o.etiquetas && o.etiquetas.length > 0 && (
         <ul className="oferta__etiquetas" aria-label="Destacados">
           {o.etiquetas.map((e) => (
             <li key={e} className={e === "Nueva" ? "oferta__etiqueta oferta__etiqueta--nueva" : "oferta__etiqueta"}>
               {e}
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {plataformas.length > 0 && (
+        <ul className="oferta__plataformas" aria-label="Plataformas incluidas">
+          {plataformas.map((p) => (
+            <li key={p.id}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/logos/plataformas/${p.id}.svg`} alt={p.nombre} width={Math.round(22 * p.ratio)} height={22} loading="lazy" />
             </li>
           ))}
         </ul>

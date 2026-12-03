@@ -43,6 +43,8 @@ export interface GrupoOfertas {
   corto?: string;
   /** Aclaración bajo el título, p. ej. "Para clientes de Fibra y Móvil" */
   nota?: string;
+  /** Extras para añadir a otra oferta (líneas adicionales, plataformas...): no cuentan para el «desde X €» */
+  complemento?: boolean;
 }
 
 export interface Compania {

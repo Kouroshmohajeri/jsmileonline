@@ -8,7 +8,7 @@ export function SiteFooter() {
       <div className="container pie__rejilla">
         <div className="pie__marca">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo.svg" alt="JSMILE, Less is more" className="pie__logo" width={180} height={86} loading="lazy" />
+          <img src="/brand/logo.svg" alt="JSMILE Online" className="pie__logo" width={220} height={53} loading="lazy" />
         </div>
 
         <nav aria-label="Servicios" className="pie__col">

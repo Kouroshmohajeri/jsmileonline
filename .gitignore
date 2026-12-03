@@ -7,3 +7,4 @@ out
 .DS_Store
 .upd.tgz
 .upd*.tgz
+_to_delete/

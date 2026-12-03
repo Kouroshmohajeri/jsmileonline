@@ -1,0 +1,129 @@
+=== JSMILE ONLINE · CÓDIGOS DE REFERENCIA (WhatsApp / AveroChat) ===
+Formato: Ref: JS-<SERVICIO>-<COMPAÑÍA>-<PRODUCTO u OFERTA>
+
+--- 1. Mensajes generales ---
+JS-GEN = Consulta general (portada, contacto, botón flotante fuera de un servicio)
+JS-FIB = Botón flotante en la página Fibra y móvil
+JS-ALA = Botón flotante en la página Alarmas
+JS-ENE = Botón flotante en la página Luz y gas
+
+--- 2. Estudio gratuito de factura (el cliente envía su factura) ---
+JS-EST-LUZ = Estudio de factura de luz
+JS-EST-LUZ-Y-GAS = Estudio de factura de luz y gas
+JS-EST-FIBRA-Y-MOVIL = Estudio de factura de fibra y móvil
+
+--- 3. Botón flotante en la página de una compañía ---
+JS-FIB-O2 = Interés en O2 (Fibra y móvil)
+JS-FIB-LOWI = Interés en Lowi (Fibra y móvil)
+JS-FIB-AVATEL = Interés en Avatel (Fibra y móvil)
+JS-FIB-WIBE = Interés en WiBe (Fibra y móvil)
+JS-FIB-VODAFONE = Interés en Vodafone (Fibra y móvil)
+JS-FIB-ORANGE = Interés en Orange (Fibra y móvil)
+JS-ALA-SEGURMA = Interés en Segurma (Alarmas)
+JS-ALA-3D-SEGURIDAD = Interés en 3D Seguridad (Alarmas)
+JS-ALA-VERISURE = Interés en Verisure (Alarmas)
+JS-ALA-ADT = Interés en ADT (Alarmas)
+JS-ALA-PROSEGUR = Interés en Prosegur (Alarmas)
+JS-ENE-IBERDROLA = Interés en Iberdrola (Luz y gas)
+JS-ENE-ENDESA = Interés en Endesa (Luz y gas)
+JS-ENE-GANA-ENERGIA = Interés en Gana Energía (Luz y gas)
+
+--- 4. Formulario «Cuéntanos qué buscas»: JS-<SERVICIO>-<COMPAÑÍA o SIN-COMPANIA>-<PRODUCTO> ---
+FIB = Fibra y móvil
+   Compañías: O2 (O2), LOWI (Lowi), AVATEL (Avatel), WIBE (WiBe), VODAFONE (Vodafone), ORANGE (Orange), SIN-COMPANIA (pide recomendación)
+   Productos: FIBRA-MOVIL (fibra y móvil), FIBRA-MOVIL-TV (fibra, móvil y TV), FIBRA (solo fibra)
+ALA = Alarmas
+   Compañías: SEGURMA (Segurma), 3D-SEGURIDAD (3D Seguridad), VERISURE (Verisure), ADT (ADT), PROSEGUR (Prosegur), SIN-COMPANIA (pide recomendación)
+   Productos: HOGAR (una alarma para casa), NEGOCIO (una alarma para negocio)
+ENE = Luz y gas
+   Compañías: IBERDROLA (Iberdrola), ENDESA (Endesa), GANA-ENERGIA (Gana Energía), SIN-COMPANIA (pide recomendación)
+   Productos: LUZ (luz), LUZ-GAS (luz y gas)
+Ejemplo: JS-FIB-O2-FIBRA-MOVIL-TV = fibra, móvil y TV con O2
+Ejemplo: JS-ALA-SIN-COMPANIA-NEGOCIO = alarma para negocio, sin compañía elegida
+
+--- 5. Carrito: JS-CAR seguido de los códigos de cada oferta, separados por espacios ---
+JS-CAR = Pedido desde el carrito
+   Ejemplo: JS-CAR LOWI-600-150 LOWI-TV-NETFLIX = Lowi fibra 600 Mb + 150 GB con Netflix añadido
+
+--- 6. Ofertas sin precio («Contáctanos» / «Envía tu factura»): JS-<SERVICIO>-<COMPAÑÍA>-<OFERTA> ---
+JS-ALA-VERISURE-VERISURE-HOGAR = Verisure: Alarma Verisure para casa (consultar precio)
+JS-ENE-IBERDROLA-IBERDROLA-AHORRO-INTELIGENTE-8H = Iberdrola: Plan Ahorro Inteligente 8 Horas (envía factura para comparativa)
+JS-ENE-IBERDROLA-IBERDROLA-IMPULSA-24H = Iberdrola: Plan Impulsa 24h (envía factura para comparativa)
+
+--- 7. Códigos de oferta (aparecen tras JS-CAR) ---
+[Fibra y móvil · O2]
+O2-600-35-MPLUS = Fibra 600 Mb + 35 GB + Movistar Plus+ · 38 €/mes
+O2-1GB-350-MPLUS = Fibra 1 Gb + 350 GB + Movistar Plus+ · 50 €/mes
+O2-600-60-DISNEY = Fibra 600 Mb + 60 GB + Movistar Plus+ y Disney+ · 45 €/mes
+O2-1GB-375-DISNEY = Fibra 1 Gb + 375 GB + Movistar Plus+ y Disney+ · 56 €/mes
+O2-600-60-NETFLIX = Fibra 600 Mb + 60 GB + Movistar Plus+ y Netflix · 47 €/mes
+O2-1GB-375-NETFLIX = Fibra 1 Gb + 375 GB + Movistar Plus+ y Netflix · 58 €/mes
+O2-600-60-TODO = Fibra 600 Mb + 60 GB + Movistar Plus+, Netflix y Disney+ · 52 €/mes
+O2-1GB-375-TODO = Fibra 1 Gb + 375 GB + Movistar Plus+, Netflix y Disney+ · 62 €/mes
+O2-600-60 = Fibra 600 Mb + 60 GB · 35 €/mes
+O2-600-10-40 = Fibra 600 Mb + 2 líneas (10 GB y 40 GB) · 35 €/mes
+O2-1GB-120 = Fibra 1 Gb + 120 GB · 38 €/mes
+O2-FIBRA-600 = Fibra 600 Mb · 27 €/mes
+O2-FIBRA-1GB = Fibra 1 Gb · 31 €/mes
+O2-2RES-300 = Fibra segunda residencia 300 Mb · 15 €/mes
+O2-2RES-600 = Fibra segunda residencia 600 Mb · 20 €/mes
+O2-2RES-1GB = Fibra segunda residencia 1 Gb · 27 €/mes
+O2-LINEA-40 = Línea adicional 40 GB · 5 €/mes
+O2-LINEA-150 = Línea adicional 150 GB · 10 €/mes
+O2-LINEA-300 = Línea adicional 300 GB · 15 €/mes
+[Fibra y móvil · Lowi]
+LOWI-600-50 = Fibra 600 Mb + 50 GB · 30 €/mes
+LOWI-600-150 = Fibra 600 Mb + 150 GB · 35 €/mes
+LOWI-1GB-100 = Fibra 1 Gb + 100 GB · 36 €/mes
+LOWI-TV-HBO = HBO Max · 6 €/mes
+LOWI-TV-DISNEY = Disney+ · 6 €/mes
+LOWI-TV-NETFLIX = Netflix · 8 €/mes
+LOWI-TV-PRIME = Prime Video · 4 €/mes
+[Fibra y móvil · Avatel]
+AVATEL-CONECTA-SENCILLO = Conecta Sencillo: Fibra 1 Gb + fijo + 100 GB · 24,99 €/mes
+AVATEL-CONECTA-DOBLE = Conecta Doble: Fibra 1 Gb + fijo + 2 líneas de 100 GB · 34,99 €/mes
+AVATEL-CONECTA-SIN-LIMITES = Conecta Sin Límites: Fibra 1 Gb + fijo + 2 líneas ilimitadas · 39,99 €/mes
+AVATEL-LINEA-25 = Línea adicional 25 GB · 5 €/mes
+AVATEL-LINEA-50 = Línea adicional 50 GB · 7,50 €/mes
+AVATEL-LINEA-100 = Línea adicional 100 GB acumulables · 5 €/mes
+AVATEL-LINEA-ILIMITADA = Línea adicional GB ilimitados · 10 €/mes
+[Fibra y móvil · WiBe]
+WIBE-600-30 = Fibra 600 Mb + 30 GB · 29,90 €/mes
+WIBE-600-60 = Fibra 600 Mb + 60 GB · 35 €/mes
+WIBE-600-150 = Fibra 600 Mb + 150 GB · 39 €/mes
+WIBE-600-ILIMITADA = Fibra 600 Mb + GB ilimitados · 48 €/mes
+WIBE-1GB-30 = Fibra 1 Gb + 30 GB · 35 €/mes
+WIBE-1GB-60 = Fibra 1 Gb + 60 GB · 39 €/mes
+WIBE-1GB-ILIMITADA = Fibra 1 Gb + GB ilimitados · 52 €/mes
+WIBE-LINEA-30 = Línea adicional 30 GB acumulables · 3 €/mes
+WIBE-LINEA-30-20 = Línea adicional 30 GB + 20 GB acumulables · 5,90 €/mes
+WIBE-LINEA-60 = Línea adicional 60 GB acumulables · 11 €/mes
+WIBE-LINEA-150-INT = Línea adicional 150 GB + 1000 min internacionales · 11 €/mes
+WIBE-LINEA-ILIMITADA = Línea adicional GB y llamadas ilimitadas · 24 €/mes
+[Fibra y móvil · Vodafone]
+VODAFONE-ONE-PRIME = ONE 600 Mb + fijo + 2 líneas 160 GB + Prime Video · 51 €/mes
+VODAFONE-ONE-HBO = ONE 600 Mb + fijo + 2 líneas 160 GB + HBO Max · 53 €/mes
+VODAFONE-ONE-DISNEY = ONE 600 Mb + fijo + 2 líneas 160 GB + Disney+ · 53 €/mes
+VODAFONE-ONE-NETFLIX = ONE 600 Mb + fijo + 2 líneas 160 GB + Netflix · 54 €/mes
+VODAFONE-ILIMITADAS = Mejora ambas líneas a ilimitadas · 5 €/mes
+VODAFONE-LINEA-IGUAL = 2.ª o 3.ª línea igual a la principal (160 GB o ilimitada) · 6 €/mes
+VODAFONE-LINEA-10 = Línea adicional 10 GB + 50 minutos · 2 €/mes
+VODAFONE-LINEA-60 = Línea adicional 60 GB · 8,50 €/mes
+VODAFONE-LINEA-160 = Línea adicional 160 GB · 11 €/mes
+VODAFONE-LINEA-ILIMITADA = Línea adicional ilimitada · 16 €/mes
+[Fibra y móvil · Orange]
+ORANGE-600-FUTBOL = Fibra 600 Mb + línea ilimitada + Todo el Fútbol · 103 €/mes
+ORANGE-1GB-PLATAFORMAS = Fibra 1 Gb + línea ilimitada + plataformas · 101 €/mes
+[Alarmas · Segurma]
+SEGURMA-TRANQUILIDAD-HOGAR = Tranquilidad Hogar · 24,50 €/mes
+[Alarmas · 3D Seguridad]
+3D-ALARMA-ESENCIAL = 3D Alarma Esencial · 20 €/mes
+[Alarmas · Verisure]
+VERISURE-HOGAR = Alarma Verisure para casa · consultar precio
+[Alarmas · ADT]
+ADT-KIT-BASIC = Kit Basic · 19,90 €/mes
+[Alarmas · Prosegur]
+PROSEGUR-SUPERSEGURIDAD-HOGAR = Alarma SuperSeguridad Hogar · 44,90 €/mes
+[Luz y gas · Iberdrola]
+IBERDROLA-AHORRO-INTELIGENTE-8H = Plan Ahorro Inteligente 8 Horas · envía factura
+IBERDROLA-IMPULSA-24H = Plan Impulsa 24h · envía factura

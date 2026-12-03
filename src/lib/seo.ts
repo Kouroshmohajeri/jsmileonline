@@ -64,7 +64,7 @@ export function schemaNegocio() {
       taxID: CONTACTO.legal.nif,
       url: SITE,
       logo: `${SITE}/brand/logo.png`,
-      image: `${SITE}/brand/logo-square-1024.png`,
+      image: `${SITE}/brand/logo-social-1200.png`,
       description:
         "Asesoramiento y contratación de fibra y móvil, alarmas, luz y gas de las principales compañías. Atención por WhatsApp en español, catalán, inglés, farsi y árabe.",
       telephone: `+${CONTACTO.prefijo}${CONTACTO.telefono}`,

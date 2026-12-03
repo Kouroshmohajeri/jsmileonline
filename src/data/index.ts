@@ -21,6 +21,14 @@ export function companiasOrdenadas(s: Servicio): Compania[] {
   return [...s.companias.filter((c) => c.prioritaria), ...s.companias.filter((c) => !c.prioritaria)];
 }
 
+/** Precios de las ofertas principales (sin líneas adicionales ni otros complementos), para el «desde X €» */
+export function preciosPrincipales(c: Compania): number[] {
+  const extras = new Set((c.grupos ?? []).filter((g) => g.complemento).map((g) => g.id));
+  return c.ofertas
+    .filter((o) => o.precioMensual !== null && !(o.grupo && extras.has(o.grupo)))
+    .map((o) => o.precioMensual as number);
+}
+
 export const RUTA = {
   servicio: (s: ServicioSlug) => `/${s}`,
   compania: (s: ServicioSlug, c: string) => `/${s}/${c}`,

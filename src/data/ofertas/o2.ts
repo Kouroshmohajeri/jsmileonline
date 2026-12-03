@@ -32,6 +32,7 @@ export const O2_GRUPOS: GrupoOfertas[] = [
   },
   {
     id: "lineas-adicionales",
+    complemento: true,
     titulo: "Líneas móviles adicionales",
     corto: "Líneas adicionales",
     nota: "Para clientes de Fibra y Móvil, con o sin TV, que necesitan más líneas móviles.",

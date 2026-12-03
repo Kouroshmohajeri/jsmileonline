@@ -9,7 +9,7 @@ export function Preloader() {
   return (
     <div className="preloader" aria-hidden="true">
       <div className="preloader__logo">
-        <Logo />
+        <Logo id="pl" />
       </div>
       <span className="preloader__barra" />
     </div>
