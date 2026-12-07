@@ -80,7 +80,7 @@ export const WIBE_OFERTAS: Oferta[] = [
   },
   {
     id: "wibe-linea-150-int", grupo: "lineas-adicionales", producto: "fibra-movil", nombre: "Línea adicional 150 GB + 1000 min internacionales",
-    precioMensual: 11, detalles: [movil("150 GB")], condiciones: "Incluye 1000 minutos de llamadas internacionales.",
+    precioMensual: 15, detalles: [movil("150 GB")], condiciones: "Incluye 1000 minutos de llamadas internacionales.",
   },
   {
     id: "wibe-linea-ilimitada", grupo: "lineas-adicionales", producto: "fibra-movil", nombre: "Línea adicional GB y llamadas ilimitadas",

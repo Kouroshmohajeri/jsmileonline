@@ -98,7 +98,7 @@ WIBE-1GB-ILIMITADA = Fibra 1 Gb + GB ilimitados · 52 €/mes
 WIBE-LINEA-30 = Línea adicional 30 GB acumulables · 3 €/mes
 WIBE-LINEA-30-20 = Línea adicional 30 GB + 20 GB acumulables · 5,90 €/mes
 WIBE-LINEA-60 = Línea adicional 60 GB acumulables · 11 €/mes
-WIBE-LINEA-150-INT = Línea adicional 150 GB + 1000 min internacionales · 11 €/mes
+WIBE-LINEA-150-INT = Línea adicional 150 GB + 1000 min internacionales · 15 €/mes
 WIBE-LINEA-ILIMITADA = Línea adicional GB y llamadas ilimitadas · 24 €/mes
 [Fibra y móvil · Vodafone]
 VODAFONE-ONE-PRIME = ONE 600 Mb + fijo + 2 líneas 160 GB + Prime Video · 51 €/mes
